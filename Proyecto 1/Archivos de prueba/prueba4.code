@@ -1,0 +1,32 @@
+nombre -> 'Grafo 1';
+nodos -> [
+  'nodo1': 'Inicio',
+  'nodo2': 'Proceso 1',
+  'nodo3': 'Decisión',
+  'nodo4': 'Proceso 2',
+  'nodo5': 'Fin'
+];
+conexiones -> [
+  {'nodo1' > 'nodo2'},
+  {'nodo2' > 'nodo3'},
+  {'nodo3' > 'nodo4'},
+  {'nodo4' > 'nodo5'}
+]
+...
+
+nombre -> 'Grafo 2';
+nodos -> [
+  'nodo1': 'Entrada',
+  'nodo2': 'Validación',
+  'nodo3': 'Aprobación',
+  'nodo4': 'Revisión',
+  'nodo5': 'Ajuste',
+  'nodo6': 'Salida'
+];
+conexiones -> [
+  {'nodo1' > 'nodo2'},
+  {'nodo1' > 'nodo3'},
+  {'nodo2' > 'nodo4'},
+  {'nodo3' > 'nodo5'},
+  {'nodo4' > 'nodo6'}
+]
