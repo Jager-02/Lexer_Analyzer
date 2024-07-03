@@ -1,0 +1,11 @@
+// Declaro mi nuevo array
+Array 78array_basico new Array [45, 87, 68, 755, 20, 7, 15, 8000];
+-----
+
+//Lo ordeno de forma descendente
+array_basico.sort( FALSE = asc );
+
+ #####
+
+/* Guardo el array en un csv para usarlo después */
+array_basico.save(80.5);

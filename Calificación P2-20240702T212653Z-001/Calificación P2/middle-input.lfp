@@ -1,0 +1,17 @@
+Array array_inter1 = new Array [45.8, 98.55, 48.1, 0, 20, 7, 63.8]; //Primer array
+Array array_inter2 = new Array [0, 1, 2, 3, 4, 5, 26.8]; //Segundo array
+Array array_inter3 = new Array ["jkl", "def", "ghi", "pqr", "abc", "mno"]; //Tercer array
+
+array_inter2.sort( asc=TRUE );
+array_inter3.sort( asc=TRUE );
+
+/*
+array_inter1.sort(asc=FALSE);
+*/
+
+array_inter1.sort(asc=TRUE);
+array_inter1.sort(asc=FALSE);
+
+array_inter3.save("inter3_ascendente.csv");
+array_inter2.save("inter2_ascendente.csv");
+array_inter1.save("inter1_descendente.csv");

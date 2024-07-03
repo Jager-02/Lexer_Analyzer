@@ -1,0 +1,23 @@
+Array avanzado = new Array [45, 88, 0.45, 0.15, 20, 7, 6.8];
+avanzado.save("avanzado.csv");
+
+Array avanzado2 = new Array [45, 98, 50, 35, 10];
+
+Array avanzado3 = new Array ["a", "x", "y", "yyy", "xyz", "abc"];
+avanzado3.save("avanzado3.csv");
+
+Array avanzado4 = new Array ["daa", "asd", "asdf", "daab", "dab", "asde"];
+
+Array avanzado5 = new Array [45.9, 55.7, 89.7, 12.5, 1.6, 4.9];
+avanzado5.save("avanzado5.csv");
+
+
+avanzado2.sort(asc=TRUE);
+
+avanzado3.sort(asc=TRUE);
+avanzado4.sort(asc=FALSE);
+avanzado5.sort(asc=TRUE);
+
+avanzado3.save("avanzado3_ascendente.csv");
+avanzado4.save("avanzado4_descendente.csv");
+avanzado5.save("avanzado5_ascendente.csv");
